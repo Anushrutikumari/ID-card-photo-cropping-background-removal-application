@@ -1,0 +1,6 @@
+{
+  "name": "ID Card Smart Crop",
+  "description": "Upload a photo and let AI automatically crop it for an ID card based on head and shoulder proportions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

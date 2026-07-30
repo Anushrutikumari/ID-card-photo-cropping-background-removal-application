@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python / Virtual Environment
+.venv/
+bg_remover/.venv/
+bg_remover/model/
+bg_remover/inputs/
+bg_remover/outputs/
+bg_remover/__pycache__/
